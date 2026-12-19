@@ -228,3 +228,5 @@ body{display:grid;grid-template-rows:auto auto 1fr var(--player-h);height:100vh}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
 }
+
+.placeholder[hidden], .results-head[hidden] { display: none; }
